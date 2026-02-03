@@ -1,0 +1,7 @@
+{
+  "name": "Ollie's Learning Odyssey",
+  "description": "An interactive, AI-powered educational adventure for children to explore math, language, and science with a friendly owl guide.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
